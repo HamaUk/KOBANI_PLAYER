@@ -1,0 +1,6 @@
+{
+  "name": "KOBANI PLAYER",
+  "description": "IPTV Player supporting M3U playlists, multi-login, EPG and Favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
